@@ -52,3 +52,7 @@
      ```bash
      ./gradlew assembleDebug
      ```
+     
+Дальше не для вас:
+
+    labelme я размечаю фото (D-next)
