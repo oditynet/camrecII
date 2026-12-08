@@ -26,7 +26,10 @@
 
 | Настройки записи | 
 | :---: |
-|  ![Настройки качества](screenshot.png) |
+<p align="center">
+  <img src="screenshot.png" width="40%" alt="Настройки качества" />
+</p>
+
 
 ---
 
